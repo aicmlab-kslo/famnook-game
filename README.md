@@ -4,7 +4,7 @@
 
 ## 遊玩
 
-GitHub Pages 開啟後，直接用手機瀏覽器打開網址即可。也可以把網址「加到主畫面」，當作小 App 使用。
+[直接打開 FamNook](https://aicmlab-kslo.github.io/famnook-game/)，用手機瀏覽器玩即可。也可以把網址「加到主畫面」，當作小 App 使用。
 
 ## 內容
 
